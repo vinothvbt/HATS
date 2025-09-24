@@ -65,9 +65,10 @@ Keep HATS minimal and useful:
 pip install -r requirements.txt
 ```
 
-### Install HATS
-
+### Install HATS 
 ```bash
+pip install hats-framework
+
 # clone & install (dev mode)
 git clone https://github.com/your-org/hats.git
 cd hats
